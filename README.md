@@ -22,8 +22,8 @@ I'm Hamza Ali, known online as **fzhamzaali**. I started ZYVRAON in Gorakhpur as
 |---|---|
 | **[Halal Street](https://halalstreet.vercel.app)** | Ethical fintech for Indian investors: Shariah-compliant stock screening, portfolio management and purification calculations. |
 | **Zyvraon App Store** (Hamza's Playstore) | An Android app store where any developer can publish an app and users download APKs directly. |
-| **Hamza's Music** (Rox Music) | A Flutter music streaming app where any artist can upload their own songs. 30+ public releases, latest v2.1.150. |
-| **Zyvraon Ad Network** | ZYVRAON's own ad network for video and audio sponsor ads, live inside Hamza's Music since v2.1.138. |
+| **Hamza Music** (Rox Music) | A Flutter music streaming app where any artist can upload their own songs. 30+ public releases, latest v2.1.150. |
+| **Zyvraon Ad Network** | ZYVRAON's own ad network for video and audio sponsor ads, live inside Hamza Music since v2.1.138. |
 
 ### Tech I use
 
