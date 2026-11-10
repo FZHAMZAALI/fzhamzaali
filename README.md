@@ -1,0 +1,34 @@
+<div align="center">
+
+<img src="fzhamzaali.webp" alt="Hamza Ali (fzhamzaali)" width="140">
+
+# Hamza Ali · fzhamzaali
+
+**Founder & CEO, ZYVRAON®** · Tech entrepreneur and full-stack developer from Gorakhpur, India
+
+[Website](https://fzhamzaali.vercel.app) · [LinkedIn](https://www.linkedin.com/in/fzhamzaali) · [Instagram](https://www.instagram.com/fzhamzaali) · [Halal Street](https://halalstreet.vercel.app)
+
+</div>
+
+---
+
+### About me
+
+I'm Hamza Ali, known online as **fzhamzaali**. I started ZYVRAON in Gorakhpur as a D2C audio brand and turned it into a software company. I design, code, ship and run every ZYVRAON product myself, from Flutter apps to the servers and admin panels behind them.
+
+### What I'm building at ZYVRAON
+
+| Product | What it is |
+|---|---|
+| **[Halal Street](https://halalstreet.vercel.app)** | Ethical fintech for Indian investors: Shariah-compliant stock screening, portfolio management and purification calculations. |
+| **Zyvraon App Store** (Hamza's Playstore) | An Android app store where any developer can publish an app and users download APKs directly. |
+| **Hamza's Music** (Rox Music) | A Flutter music streaming app where any artist can upload their own songs. 30+ public releases, latest v2.1.150. |
+| **Zyvraon Ad Network** | ZYVRAON's own ad network for video and audio sponsor ads, live inside Hamza's Music since v2.1.138. |
+
+### Tech I use
+
+`Flutter` `Dart` `Android` `Full-stack web` `AWS (EC2, ECS, API Gateway, CloudFront)` `Vercel` `GitHub`
+
+### Work with me
+
+Open to freelance and collaboration on app development, full-stack web and fintech products. Reach me on [LinkedIn](https://www.linkedin.com/in/fzhamzaali) or [Instagram](https://www.instagram.com/fzhamzaali).
