@@ -4,7 +4,7 @@
 
 # Hamza Ali · fzhamzaali
 
-**Founder & CEO, ZYVRAON®** · Tech entrepreneur and full-stack developer from Gorakhpur, India
+**Founder & CEO, Zyvraon Terminals Pvt Ltd (ZYVRAON®)** · Tech entrepreneur and full-stack developer from Gorakhpur, India
 
 [Website](https://fzhamzaali.vercel.app) · [Vybase](https://vybase.zyvraone.site) · [LinkedIn](https://www.linkedin.com/in/fzhamzaali) · [Instagram](https://www.instagram.com/fzhamzaali) · [Halal Street](https://halalstreet.vercel.app)
 
@@ -14,7 +14,7 @@
 
 ### About me
 
-I'm Hamza Ali, known online as **fzhamzaali**. I started ZYVRAON in Gorakhpur as a D2C audio brand and turned it into a software company. I design, code, ship and run every ZYVRAON product myself, from Flutter apps to the servers and admin panels behind them.
+I'm Hamza Ali, known online as **fzhamzaali**. I started ZYVRAON in Gorakhpur as a D2C audio brand and turned it into a software company, Zyvraon Terminals Pvt Ltd. I design, code, ship and run every ZYVRAON product myself, from Flutter apps to the servers and admin panels behind them.
 
 ### What I'm building at ZYVRAON
 
