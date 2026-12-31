@@ -4,7 +4,7 @@
 
 # Hamza Ali · fzhamzaali
 
-**Founder & CEO, Zyvraon** · Tech entrepreneur and full-stack developer from Gorakhpur, India
+**Founder & CEO, Vybase Platforms** · Tech entrepreneur and full-stack developer from Gorakhpur, India
 
 [Website](https://fzhamzaali.vercel.app) · [Vybase](https://vybase.zyvraone.site) · [LinkedIn](https://www.linkedin.com/in/fzhamzaali) · [Instagram](https://www.instagram.com/fzhamzaali) · [Halal Street](https://halalstreet.vercel.app)
 
@@ -14,9 +14,9 @@
 
 ### About me
 
-I'm Hamza Ali, known online as **fzhamzaali**. I started Zyvraon in Gorakhpur as a D2C audio brand and turned it into a software company. I design, code, ship and run every Zyvraon product myself, from Flutter apps to the servers and admin panels behind them.
+I'm Hamza Ali, known online as **fzhamzaali**. I started Vybase Platforms (formerly Zyvraon) in Gorakhpur as a D2C audio brand and turned it into a software company. I design, code, ship and run every Vybase Platforms product myself, from Flutter apps to the servers and admin panels behind them.
 
-### What I'm building at Zyvraon
+### What I'm building at Vybase Platforms
 
 | Product | What it is |
 |---|---|
@@ -24,7 +24,7 @@ I'm Hamza Ali, known online as **fzhamzaali**. I started Zyvraon in Gorakhpur as
 | **[Halal Street](https://halalstreet.vercel.app)** | Ethical fintech for Indian investors: Shariah-compliant stock screening, portfolio management and purification calculations. |
 | **Zyvraon App Store** (Hamza's Playstore) | An Android app store where any developer can publish an app and users download APKs directly. |
 | **Hamza Music** (Rox Music) | A Flutter music streaming app where any artist can upload their own songs. 30+ public releases, latest v2.1.150. |
-| **Zyvraon Ad Network** | Zyvraon's own ad network for video and audio sponsor ads, live inside Hamza Music since v2.1.138. |
+| **Zyvraon Ad Network** | The company's own ad network for video and audio sponsor ads, live inside Hamza Music since v2.1.138. |
 
 ### Tech I use
 
